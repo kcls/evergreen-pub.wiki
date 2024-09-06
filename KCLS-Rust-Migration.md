@@ -32,8 +32,10 @@ https://github.com/kcls/evergreen-universe-rs
 ## Future
 
 * HTTP Gateway
+  * Replaces OpenSRF osrf_json_gateway.c
   * https://github.com/kcls/evergreen-universe-rs/blob/main/evergreen/src/bin/http-gateway.rs
 * Webscockets Gateway
+  * Replaces websocketd + OpenSRF websocket-stdio.c
   * https://github.com/kcls/evergreen-universe-rs/blob/main/evergreen/src/bin/websockets.rs
 * OpenSRF Router
   * https://github.com/kcls/evergreen-universe-rs/blob/main/evergreen/src/bin/router.rs
