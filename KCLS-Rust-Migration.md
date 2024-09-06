@@ -1,16 +1,22 @@
 # KCLS Rust Migration
 
-KCLS is in the process of re-implementing and replacing some Evergreen components (mostly Perl and C) with Rust variants.  This page tracks our plans and progress.
+KCLS is re-implementing and replacing various Evergreen components (mostly Perl and C) with Rust variants.  This page tracks our plans and progress.
 
-## Live in Production
+## Rust Repository
 
-* On Order MARC Audience Repair Script
-  * https://github.com/kcls/evergreen-universe-rs/blob/main/kcls/src/bin/on-order-audience-repairs.rs
-* Call Number Repair Utility Script (likely a one-off)
-  * https://github.com/kcls/evergreen-universe-rs/blob/main/kcls/src/bin/repair-call-numbers.rs
+https://github.com/kcls/evergreen-universe-rs
+
+## Rust Code Live in Production
+
 * `egsh`
   * Replaces `srfsh`
   * https://github.com/kcls/evergreen-universe-rs/blob/main/evergreen/src/bin/egsh.rs
+* On Order MARC Audience Repair Script
+  * Local utility script
+  * https://github.com/kcls/evergreen-universe-rs/blob/main/kcls/src/bin/on-order-audience-repairs.rs
+* Call Number Repair Utility Script
+  * Local utility script / likely a one-off
+  * https://github.com/kcls/evergreen-universe-rs/blob/main/kcls/src/bin/repair-call-numbers.rs
 
 ## Staging / Pending Production Migration
 
@@ -20,7 +26,7 @@ KCLS is in the process of re-implementing and replacing some Evergreen component
   * Front-end for SIPServer replacement
   * https://github.com/kcls/evergreen-universe-rs/tree/main/sip2-mediator
 * SIP2 OpenSRF Service
-  * Band-end for SIPServer replacement.  Called by SIP2 mediator.
+  * Back-end for SIPServer replacement.
   * https://github.com/kcls/evergreen-universe-rs/tree/main/evergreen/src/services/sip2
 
 ## Future
