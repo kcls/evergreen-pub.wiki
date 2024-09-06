@@ -8,6 +8,9 @@ KCLS is in the process of re-implementing and replacing some Evergreen component
   * https://github.com/kcls/evergreen-universe-rs/blob/main/kcls/src/bin/on-order-audience-repairs.rs
 * Call Number Repair Utility Script (likely a one-off)
   * https://github.com/kcls/evergreen-universe-rs/blob/main/kcls/src/bin/repair-call-numbers.rs
+* EGSH
+  * Replaces `srfsh`
+  * https://github.com/kcls/evergreen-universe-rs/blob/main/evergreen/src/bin/egsh.rs
 
 ## Staging / Pending Production Migration
 
@@ -19,3 +22,12 @@ KCLS is in the process of re-implementing and replacing some Evergreen component
 * SIP2 OpenSRF Service
   * Band-end for SIPServer replacement.  Called by SIP2 mediator.
   * https://github.com/kcls/evergreen-universe-rs/tree/main/evergreen/src/services/sip2
+
+## Future
+
+* HTTP Gateway
+  * https://github.com/kcls/evergreen-universe-rs/blob/main/evergreen/src/bin/http-gateway.rs
+* Webscockets Gateway
+  * https://github.com/kcls/evergreen-universe-rs/blob/main/evergreen/src/bin/websockets.rs
+* OpenSRF Router
+  * https://github.com/kcls/evergreen-universe-rs/blob/main/evergreen/src/bin/router.rs
