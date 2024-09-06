@@ -1,6 +1,6 @@
 # KCLS Rust Migration
 
-KCLS is in the process of re-implementing and replacing some Evergreen components (mostly Perl and C) with Rust variants.  This page tracks our progress.
+KCLS is in the process of re-implementing and replacing some Evergreen components (mostly Perl and C) with Rust variants.  This page tracks our plans and progress.
 
 ## Live in Production
 
@@ -8,7 +8,7 @@ KCLS is in the process of re-implementing and replacing some Evergreen component
   * https://github.com/kcls/evergreen-universe-rs/blob/main/kcls/src/bin/on-order-audience-repairs.rs
 * Call Number Repair Utility Script (likely a one-off)
   * https://github.com/kcls/evergreen-universe-rs/blob/main/kcls/src/bin/repair-call-numbers.rs
-* EGSH
+* `egsh`
   * Replaces `srfsh`
   * https://github.com/kcls/evergreen-universe-rs/blob/main/evergreen/src/bin/egsh.rs
 
