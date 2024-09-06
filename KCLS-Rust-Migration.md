@@ -21,6 +21,7 @@ https://github.com/kcls/evergreen-universe-rs
 ## Pre-Production
 
 * Bib-to-Auth linker
+  * Replaces authority_control_fields.pl
   * https://github.com/kcls/evergreen-universe-rs/blob/main/kcls/src/bin/bib-to-auth-linker.rs
 * SIP2 Mediator
   * Front-end for SIPServer replacement
