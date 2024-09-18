@@ -32,12 +32,12 @@ https://github.com/kcls/evergreen-universe-rs
 * EDI File Fetcher
   * Partial replacement for edi_fetcher.pl
   * https://github.com/kcls/evergreen-universe-rs/blob/main/evergreen/src/bin/edi-file-fetcher.rs
-
-## Future
-
 * HTTP Gateway
   * Replaces OpenSRF osrf_json_gateway.c
   * https://github.com/kcls/evergreen-universe-rs/blob/main/evergreen/src/bin/http-gateway.rs
+
+## Future
+
 * Webscockets Gateway
   * Replaces websocketd + OpenSRF websocket-stdio.c
   * https://github.com/kcls/evergreen-universe-rs/blob/main/evergreen/src/bin/websockets.rs
