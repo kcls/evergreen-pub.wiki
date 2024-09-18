@@ -29,6 +29,9 @@ https://github.com/kcls/evergreen-universe-rs
 * SIP2 OpenSRF Service
   * Back-end for SIPServer replacement.
   * https://github.com/kcls/evergreen-universe-rs/tree/main/evergreen/src/services/sip2
+* EDI File Fetcher
+  * Partial replacement for edi_fetcher.pl
+  * https://github.com/kcls/evergreen-universe-rs/blob/main/evergreen/src/bin/edi-file-fetcher.rs
 
 ## Future
 
