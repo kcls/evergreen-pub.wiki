@@ -9,7 +9,7 @@ https://github.com/kcls/evergreen-universe-rs
 ## Rust Code Live in Production
 
 * `egsh`
-  * Replaces `srfsh`
+  * Replacement `srfsh`
   * https://github.com/kcls/evergreen-universe-rs/blob/main/evergreen/src/bin/egsh.rs
 * On Order MARC Audience Repair Script
   * Local utility script
@@ -21,7 +21,7 @@ https://github.com/kcls/evergreen-universe-rs
 ## Pre-Production
 
 * Bib-to-Auth linker
-  * Replaces authority_control_fields.pl
+  * Replacement authority_control_fields.pl
   * https://github.com/kcls/evergreen-universe-rs/blob/main/kcls/src/bin/bib-to-auth-linker.rs
 * SIP2 Mediator
   * Front-end for SIPServer replacement
@@ -33,7 +33,7 @@ https://github.com/kcls/evergreen-universe-rs
   * Partial replacement for edi_fetcher.pl
   * https://github.com/kcls/evergreen-universe-rs/blob/main/evergreen/src/bin/edi-file-fetcher.rs
 * HTTP Gateway
-  * Replaces OpenSRF osrf_json_gateway.c
+  * Replacement OpenSRF osrf_json_gateway.c
   * https://github.com/kcls/evergreen-universe-rs/blob/main/evergreen/src/bin/http-gateway.rs
 
 ## Future
