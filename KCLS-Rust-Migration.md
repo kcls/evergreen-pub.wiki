@@ -17,6 +17,11 @@ https://github.com/kcls/evergreen-universe-rs
 * Call Number Repair Utility Script
   * Local utility script / likely a one-off
   * https://github.com/kcls/evergreen-universe-rs/blob/main/kcls/src/bin/repair-call-numbers.rs
+* HTTP Gateway
+  * Replacement OpenSRF osrf_json_gateway.c
+  * Currently augmenting instead of replacing
+  * https://github.com/kcls/evergreen-universe-rs/blob/main/evergreen/src/bin/http-gateway.rs
+  * https://evgclient.kcls.org/eg-http-gateway?service=open-ils.actor&method=open-ils.actor.org_tree.retrieve&format=hashfull
 
 ## Pre-Production
 
@@ -32,9 +37,7 @@ https://github.com/kcls/evergreen-universe-rs
 * EDI File Fetcher
   * Partial replacement for edi_fetcher.pl
   * https://github.com/kcls/evergreen-universe-rs/blob/main/evergreen/src/bin/edi-file-fetcher.rs
-* HTTP Gateway
-  * Replacement OpenSRF osrf_json_gateway.c
-  * https://github.com/kcls/evergreen-universe-rs/blob/main/evergreen/src/bin/http-gateway.rs
+
 
 ## Future
 
