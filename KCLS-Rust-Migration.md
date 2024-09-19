@@ -18,8 +18,7 @@ https://github.com/kcls/evergreen-universe-rs
   * Local utility script / likely a one-off
   * https://github.com/kcls/evergreen-universe-rs/blob/main/kcls/src/bin/repair-call-numbers.rs
 * HTTP Gateway
-  * Replacement OpenSRF osrf_json_gateway.c
-  * Currently augmenting instead of replacing
+  * Replacement for OpenSRF osrf_json_gateway.c / Currently augmenting
   * https://github.com/kcls/evergreen-universe-rs/blob/main/evergreen/src/bin/http-gateway.rs
   * https://evgclient.kcls.org/eg-http-gateway?service=open-ils.pcrud&method=open-ils.pcrud.retrieve.aou&param=%22ANONYMOUS%22&param=1&param={%22flesh%22:-1,%22flesh_fields%22:{%22aou%22:[%22children%22,%22ou_type%22]}}&format=hashfull
 
