@@ -44,3 +44,7 @@ https://github.com/kcls/evergreen-universe-rs
   * https://github.com/kcls/evergreen-universe-rs/blob/main/evergreen/src/bin/websockets.rs
 * OpenSRF Router
   * https://github.com/kcls/evergreen-universe-rs/blob/main/evergreen/src/bin/router.rs
+* Auth-to-Auth linker
+  * Replacement authority_authority_linker.pl
+  * https://github.com/kcls/evergreen-universe-rs/blob/main/evergreen/src/bin/auth-to-auth-linker.rs
+
