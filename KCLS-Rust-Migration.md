@@ -21,22 +21,21 @@ https://github.com/kcls/evergreen-universe-rs
   * Replacement for OpenSRF osrf_json_gateway.c / Currently augmenting
   * https://github.com/kcls/evergreen-universe-rs/blob/main/evergreen/src/bin/http-gateway.rs
   * https://evgmobile.kcls.org/eg-http-gateway?service=open-ils.pcrud&method=open-ils.pcrud.retrieve.aou&param=%22ANONYMOUS%22&param=1&param={%22flesh%22:-1,%22flesh_fields%22:{%22aou%22:[%22children%22,%22ou_type%22]}}&format=hashfull
+* SIP2 Mediator
+  * Front-end for SIPServer replacement / Currently augmenting
+  * https://github.com/kcls/evergreen-universe-rs/tree/main/sip2-mediator
+* SIP2 OpenSRF Service
+  * Back-end for SIPServer replacement.
+  * https://github.com/kcls/evergreen-universe-rs/tree/main/evergreen/src/services/sip2
 
 ## Pre-Production
 
 * Bib-to-Auth linker
   * Replacement authority_control_fields.pl
   * https://github.com/kcls/evergreen-universe-rs/blob/main/kcls/src/bin/bib-to-auth-linker.rs
-* SIP2 Mediator
-  * Front-end for SIPServer replacement
-  * https://github.com/kcls/evergreen-universe-rs/tree/main/sip2-mediator
-* SIP2 OpenSRF Service
-  * Back-end for SIPServer replacement.
-  * https://github.com/kcls/evergreen-universe-rs/tree/main/evergreen/src/services/sip2
 * EDI File Fetcher
   * Partial replacement for edi_fetcher.pl
   * https://github.com/kcls/evergreen-universe-rs/blob/main/evergreen/src/bin/edi-file-fetcher.rs
-
 
 ## Future
 
