@@ -11,15 +11,12 @@ https://github.com/kcls/evergreen-universe-rs
 * `egsh`
   * Replaces `srfsh`
   * https://github.com/kcls/evergreen-universe-rs/blob/main/evergreen/src/bin/egsh.rs
-
 * On Order MARC Audience Repair Script
   * Local utility script
   * https://github.com/kcls/evergreen-universe-rs/blob/main/kcls/src/bin/on-order-audience-repairs.rs
-
 * Call Number Repair Utility Script
   * Local utility script / likely a one-off
   * https://github.com/kcls/evergreen-universe-rs/blob/main/kcls/src/bin/repair-call-numbers.rs
-
 * HTTP Gateway
   * Replaces OpenSRF osrf_json_gateway.c / Currently augmenting
   * https://github.com/kcls/evergreen-universe-rs/blob/main/evergreen/src/bin/http-gateway.rs
@@ -28,7 +25,6 @@ https://github.com/kcls/evergreen-universe-rs
 * SIP2 Mediator
   * Front-end for SIPServer replacement / Currently augmenting
   * https://github.com/kcls/evergreen-universe-rs/tree/main/sip2-mediator
-
 * SIP2 OpenSRF Service
   * Back-end for SIPServer replacement.
   * https://github.com/kcls/evergreen-universe-rs/tree/main/evergreen/src/services/sip2
@@ -38,7 +34,6 @@ https://github.com/kcls/evergreen-universe-rs
 * Bib-to-Auth linker
   * Replaces authority_control_fields.pl
   * https://github.com/kcls/evergreen-universe-rs/blob/main/kcls/src/bin/bib-to-auth-linker.rs
-
 * EDI File Fetcher
   * Partial replacement for edi_fetcher.pl
   * https://github.com/kcls/evergreen-universe-rs/blob/main/evergreen/src/bin/edi-file-fetcher.rs
@@ -48,10 +43,8 @@ https://github.com/kcls/evergreen-universe-rs
 * Webscockets Gateway
   * Replaces websocketd + OpenSRF websocket-stdio.c
   * https://github.com/kcls/evergreen-universe-rs/blob/main/evergreen/src/bin/websockets.rs
-
 * OpenSRF Router
   * https://github.com/kcls/evergreen-universe-rs/blob/main/evergreen/src/bin/router.rs
-
 * Auth-to-Auth linker (thanks, Jane!)
   * Replaces authority_authority_linker.pl
   * https://github.com/kcls/evergreen-universe-rs/blob/main/evergreen/src/bin/auth-to-auth-linker.rs
