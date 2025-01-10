@@ -21,7 +21,6 @@ https://github.com/kcls/evergreen-universe-rs
   * Replaces OpenSRF osrf_json_gateway.c / Currently augmenting
   * https://github.com/kcls/evergreen-universe-rs/blob/main/evergreen/src/bin/http-gateway.rs
   * [Gateway Hash Format Example](https://evgmobile.kcls.org/eg-http-gateway?service=open-ils.pcrud&method=open-ils.pcrud.retrieve.aou&param=%22ANONYMOUS%22&param=1&param={%22flesh%22:-1,%22flesh_fields%22:{%22aou%22:[%22children%22,%22ou_type%22]}}&format=hashfull)
-
 * SIP2 Mediator
   * Front-end for SIPServer replacement / Currently augmenting
   * https://github.com/kcls/evergreen-universe-rs/tree/main/sip2-mediator
